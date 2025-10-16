@@ -6,7 +6,7 @@ class TicTacToeGame:
       ['_','_','_'],
       ['_','_','_']
       ]
-        
+
     def get_available_spaces(self):
       available_spaces = []
       for row in range(3):
@@ -17,6 +17,7 @@ class TicTacToeGame:
 
     def mark_board(self, mark, row, col):
       self.board[row][col] = mark
+      self.num_of_
 
     def reset_board(self):
       for row in range(3):
